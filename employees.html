@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/employees.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <title>TEAMFLOW - Accueil</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Cormorant:ital,wght@0,300..700;1,300..700&family=Italianno&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lora:ital,wght@0,40OTH;1,40OTH&family=Merriweather:ital,opsz,wght@O,18..144,3OOTH;1,18..144,3OOTH&family=Open+Sans:ital,wght@O,3OOTH..8OOTH;1,3OOTH..8OOTH&family=Playfair+Display:ital,wght@O,4OOTH..9OOTH;1,4OOTH..9OOTH&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h2>TEAMFLOW</h2>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Accueil</a>
+                <!-- <a href="about.html">À propos</a> -->
+                <a href="employees.html">Nos Employés</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="nav-links-modal">
+                
+                <i id="close" class="fa-solid fa-xmark"></i>
+                
+                <div class="logo-modal">
+                    <h2>TEAMFLOW</h2>
+                </div>
+                <div class="liens">
+                    <a href="index.html">Accueil</a>
+                    <a href="employees.html">Nos Employés</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+            <div class="nav-btn">
+                <i id="soleil" class="fas fa-sun" style="font-size: 1.2rem; color: #fbbf24; cursor: pointer; display:none;"></i>
+                <i id="lune" class="fas fa-moon" style="font-size: 1.2rem; color: #60a5fa; cursor: pointer;"></i>
+            </div>
+            <i id="bars" class="fas fa-bars"></i>
+        </nav>
+    </header>
+
+    <main>
+        <section class="container-users">
+            <div class="title-content">
+                <h1>Nos employés</h1>
+                <div class="separateur"></div>
+            </div>
+            <div class="filter-content">
+                <div class="search-filter">
+                    <input type="text" id="search" placeholder="Rechercher un employé...">
+                    <i class="fas fa-search"></i>
+                </div>
+
+                <div class="gallery-filter-content">
+                    <div class="gallery-filter">
+                        <select id="select-departement">
+                            <option value="all">Voir les départements</option>
+                            <option value="informatique">département informatique</option>
+                            <option value="commerciale">département commerciale</option>
+                            <option value="rh">département ressources humaines</option>
+                        </select>
+                    </div>
+
+                    <div class="gallery-filter">
+                        <select id="select-poste">
+                            <option value="all">Voir les postes</option>
+                            <option value="pdg">PDG</option>
+                            <option value="dg">DG</option>
+                            <option value="ass-pdg">Ass PDG</option>
+                            <option value="responsable-rh">Responsables ressources humaines</option>
+                            <option value="gestionnaire-employes">Gestionnaire des employés</option>
+                            <option value="charge-rh">Chargé RH</option>
+                            <option value="ass-rh">Assistant RH</option>
+                            <option value="agent-accueil">Agent d'Accueil</option>
+                            <option value="Secrétaire-de-direction">Secrétaire de Direction</option>
+                            <option value="respon-infomatique">Responsable Informatique</option>
+                            <option value="dev-chef">Développeur en chef</option>
+                            <option value="dev">Développeur</option>
+                            <option value="techn-chef">Technicien en chef</option>
+                            <option value="techn">Technicien</option>
+                            <option value="respon-commercial">Responsable Commercial</option>
+                            <option value="chef-conception-commercial">Chef de conception commerciale</option>
+                            <option value="agent-commercial">Agent commercial</option>
+                            <option value="admi-budget">Administrateur du budget</option>
+                            <option value="comptable">Comptable</option>
+                            <option value="comptable">Comptable</option>
+                            <option value="analyse-fin">Analyste financier</option>
+                            <option value="caissier">Caissier</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            <div class="content-users">
+                <div class="user user1" data-post="pdg">
+                    <img src="./assests/img/william.png" alt="users-01">
+                    <p>William MUKONGO</p>
+                    <p>PDG</p>
+                    <p>Définit la vision globale et dirige toute l’entreprise.</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                        <a href="https://wa.me/243893939614" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="user user2" data-post="ass-pdg">
+                    <img src="./assests/img/patrice.jpg" alt="users-01">
+                    <p>Patrice Mukendi</p>
+                    <p>Assistant du PDG</p>
+                    <p>Aide le PDG dans la gestion quotidienne et l’organisation</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                         <a href="https://wa.me/2438484472701" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="user user3" data-post="dg">
+                    <img src="./assests/img/florimond.jpeg" alt="users-01">
+                    <p>Florimond Mulumba</p>
+                    <p>Directeur Général</p>
+                    <p>Supervise toutes les activités et applique la stratégie du PDG</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                        <a href="https://wa.me/243844851397" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="user user4" data-departement="rh" data-post="gestionnaire-employes">
+                    <img src="./assests/img/blessing.jpeg" alt="users-01">
+                    <p>Blessing Layenga</p>
+                    <p>Gestionnaire des employés</p>
+                    <p>Suit les dossiers et le bien-être des employés.</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                         <a href="https://wa.me/243818259179" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="user user5" data-departement="informatique" data-post="respon-informatique" data-aos="zoom-out-up">
+                    <img src="./assests/img/prosper.jpg" alt="users-01">
+                    <p>Prospère Malaba</p>
+                    <p>Responsable Informatique</p>
+                    <p>Coordonne tous les projets IT de l’entreprise.</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                        <a href="https://wa.me/243835167273" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="user user6" data-departement="rh" data-post="responsable-rh" data-aos="zoom-out-up">
+                    <img src="./assests/img/denis.jpg" alt="users-01">
+                    <p>Denise Djoli</p>
+                    <p>Responsable RH</p>
+                    <p>Gère la politique du personnel et les recrutements.</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                         <a href="https://wa.me/243838044455" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="user user7" data-departement="informatique" data-post="techn-chef" data-aos="zoom-out-up">
+                    <img src="./assests/img/jonas.jpg" alt="users-01">
+                    <p>Jonas Leba</p>
+                    <p>Technicien en chef</p>
+                    <p>Supervise l’équipe technique et les interventions.</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                         <a href="https://wa.me/243893939614" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="user user8" data-departement="commerciale" data-post="respon-commerciale" data-aos="zoom-out-up">
+                    <img src="./assests/img/gemima.jpg" alt="users-01">
+                    <p>Jemima Ngoy</p>
+                    <p>Responsable Commercial</p>
+                    <p>Développe les stratégies de vente de l’entreprise.</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                         <a href="https://wa.me/243961174000" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="user user9" data-departement="commerciale" data-post="admi-budget" data-aos="zoom-out-up">
+                    <img src="./assests/img/alain.jfif" alt="users-01">
+                    <p>Alain Mulumba</p>
+                    <p>Administrateur du budget</p>
+                    <p>Contrôle les finances et les dépenses.</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                         <a href="https://wa.me/243961174000" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="user user10" data-departement="rh" data-post="charge-rh" data-aos="zoom-out-up">
+                    <img src="./assests/img/blaise.jfif" alt="users-01">
+                    <p>Blaise Kimbangu</p>
+                    <p>Chargé RH</p>
+                    <p>S’occupe des tâches administratives liées aux employés.</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                         <a href="https://wa.me/243961174000" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="user user11" data-departement="informatique" data-post="dev" data-aos="zoom-out-up">
+                    <img src="./assests/img/fiston.jfif" alt="users-01">
+                    <p>Fiston Ilunga</p>
+                    <p>Développeur</p>
+                    <p>Corrige les bugs et optimise le code.</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                         <a href="https://wa.me/243961174000" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="user user12" data-departement="rh" data-post="ass-rh" data-aos="zoom-out-up">
+                    <img src="./assests/img/amani.jfif" alt="users-01">
+                    <p>Amani Kabwe</p>
+                    <p>Assistant RH</p>
+                    <p>Soutient l’équipe RH dans les opérations quotidiennes.</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                         <a href="https://wa.me/243961174000" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="user user13" data-departement="informatique" data-post="dev-chef" data-aos="zoom-out-up">
+                    <img src="./assests/img/chantal.jfif" alt="users-01">
+                    <p>Chantal Ngalula</p>
+                    <p>Développeur en chef</p>
+                    <p>Dirige l’équipe de développement et les projets logiciels.</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                         <a href="https://wa.me/243961174000" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="user user14" data-departement="commerciale" data-post="agent-commercial" data-aos="zoom-out-up">
+                    <img src="./assests/img/faiza.jfif" alt="users-01">
+                    <p>Faïza Bolingo</p>
+                    <p>Agent commercial</p>
+                    <p>Présente et vend les produits.</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                         <a href="https://wa.me/243961174000" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="user user15" data-departement="informatique" data-post="dev" data-aos="zoom-out-up">
+                    <img src="./assests/img/dieudonne.jfif" alt="users-01">
+                    <p>Dieudonné Mpaka</p>
+                    <p>Développeur</p>
+                    <p>Conçoit et améliore les applications internes.</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                         <a href="https://wa.me/243961174000" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="user user16" data-departement="commerciale" data-post="comptable" data-aos="zoom-out-up">
+                    <img src="./assests/img/deborah.jfif" alt="users-01">
+                    <p>Déborah Mbuyi</p>
+                    <p>Comptable</p>
+                    <p>Enregistre les opérations financières.</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                         <a href="https://wa.me/243961174000" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="user user17" data-departement="commerciale" data-post="agent-commercial" data-aos="zoom-out-up">
+                    <img src="./assests/img/elise.jfif" alt="users-01">
+                    <p>Élise Kavira</p>
+                    <p>Agent commercial</p>
+                    <p>Prospecte et recherche de nouveaux clients.</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                         <a href="https://wa.me/243961174000" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="user user18" data-departement="commerciale" data-post="comptable" data-aos="zoom-out-up">
+                    <img src="./assests/img/martine.jfif" alt="users-01">
+                    <p>Martine Ngalula</p>
+                    <p>Comptable</p>
+                    <p>Enregistre les opérations financières.</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                         <a href="https://wa.me/243961174000" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="user user19" data-departement="informatique" data-post="techn" data-aos="zoom-out-up">
+                    <img src="./assests/img/eric.jfif" alt="users-01">
+                    <p>Éric Mwamba</p>
+                    <p>Technicien</p>
+                    <p>Résout les problèmes matériels et logiciels.</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                         <a href="https://wa.me/243961174000" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="user user20" data-departement="commerciale" data-post="agent-commercial" data-aos="zoom-out-up">
+                    <img src="./assests/img/grace.jfif" alt="users-01">
+                    <p>Grâce Tshimanga</p>
+                    <p>Agent commercial</p>
+                    <p>Suit les ventes et les commandes.</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                         <a href="https://wa.me/243961174000" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="user user21" data-departement="commerciale" data-post="agent-commercial" data-aos="zoom-out-up">
+                    <img src="./assests/img/helene.jfif" alt="users-01">
+                    <p>Hélène Masika</p>
+                    <p>Agent commercial</p>
+                    <p>Participe aux actions marketing terrain.</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                         <a href="https://wa.me/243961174000" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="user user22" data-departement="commerciale" data-post="agent-commercial" data-aos="zoom-out-up">
+                    <img src="./assests/img/irene.jfif" alt="users-01">
+                    <p>Irène Lukusa</p>
+                    <p>Agent commercial</p>
+                    <p>Aide à la fidélisation des clients.</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                         <a href="https://wa.me/243961174000" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="user user23" data-departement="commerciale" data-post="caissier" data-aos="zoom-out-up">
+                    <img src="./assests/img/jean.jfif" alt="users-01">
+                    <p>Jean Mbuyi</p>
+                    <p>Caissier</p>
+                    <p>Gère les encaissements et paiements.</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                         <a href="https://wa.me/243961174000" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="user user24" data-departement="commerciale" data-post="caissier" data-aos="zoom-out-up">
+                    <img src="./assests/img/justine.jfif" alt="users-01">
+                    <p>Justine Bangala</p>
+                    <p>Caissiere</p>
+                    <p>Assure les opérations de caisse quotidiennes.</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                         <a href="https://wa.me/243961174000" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="user user25" data-departement="informatique" data-post="techn" data-aos="zoom-out-up">
+                    <img src="./assests/img/jean-claude.jfif" alt="users-01">
+                    <p>Jean-Claude Katumbayi</p>
+                    <p>Technicien</p>
+                    <p>AIntervient sur les pannes et installations.</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                         <a href="https://wa.me/243961174000" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="user user26" data-departement="informatique" data-post="dev" data-aos="zoom-out-up">
+                    <img src="./assests/img/nathan.jfif" alt="users-01">
+                    <p>Junior Bula</p>
+                    <p>Développeur</p>
+                    <p>Programme des fonctionnalités pour les systèmes.</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                         <a href="https://wa.me/243961174000" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="user user27" data-departement="informatique" data-post="dev" data-aos="zoom-out-up">
+                    <img src="./assests/img/heritier.jfif" alt="users-01">
+                    <p>Heritier Kabala</p>
+                    <p>Développeur</p>
+                    <p>Participe à la création des solutions logicielles.</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                         <a href="https://wa.me/243961174000" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="user user28" data-departement="commerciale" data-post="agent-commercial" data-aos="zoom-out-up">
+                    <img src="./assests/img/issac.jfif" alt="users-01">
+                    <p>Isaac Lomami</p>
+                    <p>Agent commercial</p>
+                    <p>Aide à la fidélisation des clients.</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                         <a href="https://wa.me/243961174000" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="user user29" data-departement="commerciale" data-post="comptable" data-aos="zoom-out-up">
+                    <img src="./assests/img/gedeon.jfif" alt="users-01">
+                    <p>Gédéon Bwanga</p>
+                    <p>Comptable</p>
+                    <p>Prépare les bilans et rapports financiers.</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                         <a href="https://wa.me/243961174000" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="user user30" data-departement="commerciale" data-post="Analyse-fin" data-aos="zoom-out-up">
+                    <img src="./assests/img/herve.jfif" alt="users-01">
+                    <p>Hervé Tshibangu</p>
+                    <p>Analyste financier</p>
+                    <p>Analyse la santé financière de l’entreprise.</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                         <a href="https://wa.me/243961174000" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="user user31" data-departement="commerciale" data-post="Secrétaire-de-direction" data-aos="zoom-out-up">
+                    <img src="./assests/img/kestia.jfif" alt="users-01">
+                    <p>Ketsia Malu</p>
+                    <p>Secrétaire de Direction</p>
+                    <p>Organise les réunions et gère les documents administratifs.</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                         <a href="https://wa.me/243961174000" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="user user32" data-departement="commerciale" data-post="responsable-marketing" data-aos="zoom-out-up">
+                    <img src="./assests/img/leoni.jfif" alt="users-01">
+                    <p>Léonie Mbuyamba</p>
+                    <p>Responsable Marketing</p>
+                    <p>Développe l'image et la visibilité de l'entreprise.</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                         <a href="https://wa.me/243961174000" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="user user33" data-departement="rh" data-post="agent-accueil" data-aos="zoom-out-up">
+                    <img src="./assests/img/moise.jfif" alt="users-01">
+                    <p>Moïse Tshimbalanga</p>
+                    <p>Agent d'Accueil</p>
+                    <p>Accueille les visiteurs et oriente les clients.</p>
+                    <div class="content-icons">
+                        <i class="fa-solid fa-envelope"></i>
+                         <a href="https://wa.me/243961174000" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+    <div class="footer-container">
+    
+        <div class="footer-column project-info">
+            <h3>TEAMFLOW</h3>
+            <p>Solution moderne et intuitive de gestion des ressources humaines développée dans le cadre de notre projet de fin d'année.</p>
+        </div>
+
+        <div class="footer-column footer-links">
+            <h3>Navigation</h3>
+            <div class="underline">
+                <a href="index.html">Accueil</a>
+                <a href="about.html">À propos</a>
+                <a href="employees.html">Nos Employés</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+
+        <div class="footer-column tech-stack">
+        <h3>Technologies</h3>
+        <ul>
+            <li>Python & Flask / Django</li>
+            <li>HTML5 / CSS3 / JavaScript</li>
+        </ul>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 - Projet de Fin d'Année | Conçu et développé par l'Équipe Projet</p>
+    </div>
+</footer>
+<script src="./js/employees.js"></script>
+<script src="./js/themes.js"></script>
+<script src="./js/modal.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+</body>
